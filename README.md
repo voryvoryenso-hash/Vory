@@ -1,4 +1,4 @@
-##👋Hey There!
+#👋Hey There!
 I'm a C++ Junior Developer and Frontend Developer
 
 # programming language knowledges :
